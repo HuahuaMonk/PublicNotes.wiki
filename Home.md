@@ -11,3 +11,5 @@
     - https://www.zhihu.com/question/35274619/answer/346506046
 - 老实人怎么处理自己的压抑
     - https://k.sina.cn/article_5355347548_13f341e5c01900evvd.html?from=mood
+- 别惹老实人
+    - https://new.qq.com/omn/20190419/20190419A047AH.html
